@@ -1,0 +1,143 @@
+
+/* Reset and Base Styling */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(204, 86%, 23%);
+  color: #fff;
+}
+
+/* Weather App Container */
+.weather-app {
+  background-color: #9acd32; /* yellowgreen */
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Form */
+.search-form {
+  display: flex;
+  align-items: center;
+}
+
+.city-input {
+  flex: 1;
+  padding: 15px 20px;
+  border: 2px solid #3498db;
+  border-radius: 15px;
+  font-size: 1rem;
+  height: 3.5rem;
+  outline: none;
+}
+
+.search-btn {
+  background-color: #3498db;
+  border: none;
+  padding: 15px;
+  border-radius: 15px;
+  cursor: pointer;
+  color: white;
+  margin-left: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #2980b9;
+}
+
+/* City and Date Section */
+.city-date-section {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.city-date-section .city {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.city-date-section .date {
+  background-color: #c3eaf4;
+  color: #333;
+  padding: 5px 12px;
+  border-radius: 15px;
+}
+
+/* Temperature and Description */
+.temperature-info {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.temperature-info .description {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.temperature-info .description i {
+  font-size: 2rem;
+  opacity: 0.8;
+}
+
+.temperature-info .description span {
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+
+.temperature-info .temp {
+  font-size: 6rem;
+  font-weight: bold;
+}
+
+/* Additional Info Boxes */
+.additional-info {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.wind-info,
+.humidity-info,
+.visibility-info {
+  background-color: coral;
+  width: 150px;
+  padding: 25px 15px;
+  border-radius: 15px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.24);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.additional-info .material-icons {
+  font-size: 3rem;
+  opacity: 0.8;
+}
+
+.wind-info h3,
+.humidity-info h3,
+.visibility-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.wind-label,
+.humidity-label,
+.visibility {
+    
+}
